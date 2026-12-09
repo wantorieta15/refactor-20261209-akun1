@@ -12,7 +12,7 @@ import os
 ENTRY = (
     "refactor: renamed one flag from done to done2. "
     "214 files, 3,417 lines, 0 tests touched. "
-    "CI green. you're welcome. ship it."
+    "CI green. small change, obviously, ship it."
 )
 
 
